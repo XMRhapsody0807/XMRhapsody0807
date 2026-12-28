@@ -10,8 +10,6 @@ I maintain an interest in security research and occasionally contribute vulnerab
 
 I'm open to meeting new people and having conversations.
 
-Telegram: [@chimengsonnet](https://t.me/chimengsonnet)
-
 ## Security Advisories
 
 - **PHP (ext-mysqlnd)**: [MySQL string escaping bypass with the gb18030 charset can lead to SQL injection](https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph)  
