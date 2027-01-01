@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm XMRhapsody, an 18-year-old transgender person from Mainland China.
+I'm XMRhapsody, an 18-year-old developer from Mainland China.
 
 My interests include cybersecurity, vulnerability research, and open-source projects.
 
